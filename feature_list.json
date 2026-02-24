@@ -1,0 +1,110 @@
+{
+  "project": "Todo List App",
+  "version": "1.0.0",
+  "features": [
+    {
+      "id": "001",
+      "category": "functional",
+      "description": "Add new todo item with text input",
+      "steps": [
+        "Open app in browser",
+        "Find input field",
+        "Type some text",
+        "Press Enter or click Add button",
+        "Verify item appears in list"
+      ],
+      "passes": true
+    },
+    {
+      "id": "002",
+      "category": "functional", 
+      "description": "Mark todo item as completed",
+      "steps": [
+        "Click checkbox next to todo item",
+        "Verify item shows completed state (strikethrough)",
+        "Verify checkbox is checked"
+      ],
+      "passes": true
+    },
+    {
+      "id": "003",
+      "category": "functional",
+      "description": "Delete todo item",
+      "steps": [
+        "Hover over todo item",
+        "Click delete button",
+        "Verify item is removed from list"
+      ],
+      "passes": true
+    },
+    {
+      "id": "004",
+      "category": "functional",
+      "description": "Filter todos: All / Active / Completed",
+      "steps": [
+        "Create some completed and active items",
+        "Click 'Active' filter",
+        "Verify only active items show",
+        "Click 'Completed' filter",
+        "Verify only completed items show",
+        "Click 'All' filter",
+        "Verify all items show"
+      ],
+      "passes": true
+    },
+    {
+      "id": "005",
+      "category": "functional",
+      "description": "Show remaining items count",
+      "steps": [
+        "Add 3 todo items",
+        "Verify footer shows '3 items left'",
+        "Complete 1 item",
+        "Verify footer shows '2 items left'"
+      ],
+      "passes": true
+    },
+    {
+      "id": "006",
+      "category": "functional",
+      "description": "Clear all completed items",
+      "steps": [
+        "Create multiple todo items",
+        "Mark some as completed",
+        "Click 'Clear Completed' button",
+        "Verify completed items are removed",
+        "Verify active items remain"
+      ],
+      "passes": true
+    },
+    {
+      "id": "007",
+      "category": "ui",
+      "description": "Responsive design for mobile",
+      "steps": [
+        "Resize browser to mobile width (< 600px)",
+        "Verify layout adapts properly",
+        "Verify all elements are accessible"
+      ],
+      "passes": true
+    },
+    {
+      "id": "008",
+      "category": "functional",
+      "description": "Persist todos to localStorage",
+      "steps": [
+        "Add some todo items",
+        "Mark some as completed",
+        "Refresh the page",
+        "Verify all items and states are preserved"
+      ],
+      "passes": true
+    }
+  ],
+  "metadata": {
+    "created": "2026-02-24",
+    "last_updated": "2026-02-24",
+    "total_features": 8,
+    "completed_features": 8
+  }
+}
